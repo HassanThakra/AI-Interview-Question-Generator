@@ -1,6 +1,4 @@
-Here is a **simple, short, clean README** for GitHub:
 
----
 
 # AI-Powered Interview Question Generator
 
@@ -33,14 +31,6 @@ Place the following in the `/data` folder:
 * intern_profiles.csv
 * job_descriptions.csv
 
-## Output
 
-Generated files include:
 
-* technical_questions.json
-* behavioral_questions.json
-* combined_questions.json
 
----
-
-If you want it even shorter, just tell me.
